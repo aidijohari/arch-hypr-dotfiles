@@ -1,0 +1,127 @@
+password = [
+    48,
+    48,
+    90,
+    103,
+    50,
+    85,
+    71,
+    55,
+    102,
+    66,
+    87,
+    56,
+    68,
+    67,
+    113,
+    97,
+    103,
+    100,
+    107,
+    71,
+    79,
+    57,
+    50,
+    104,
+    119,
+    84,
+    113,
+    97,
+    113,
+    55,
+    47,
+    108,
+    104,
+    90,
+    69,
+    80,
+    43,
+    74,
+    69,
+    76,
+    56,
+    115,
+    74,
+    111,
+    80,
+    71,
+    76,
+    76,
+    105,
+    43,
+    73,
+    50,
+    54,
+    118,
+    90,
+    103,
+    89,
+    48,
+    74,
+    70,
+    52,
+    112,
+    122,
+    49,
+    82,
+    103,
+]
+size = [
+    0,
+    0,
+    0,
+    0,
+]
+size_ft = [
+    0,
+    0,
+    0,
+    0,
+]
+size_pf = [
+    0,
+    0,
+    0,
+    0,
+]
+view_style = 'original'
+scroll_style = 'scrollauto'
+image_quality = 'balanced'
+custom_image_quality = [50]
+show_remote_cursor = false
+lock_after_session_end = false
+terminal-persistent = false
+privacy_mode = false
+allow_swap_key = false
+port_forwards = []
+direct_failures = 0
+disable_audio = false
+disable_clipboard = false
+enable-file-copy-paste = true
+show_quality_monitor = false
+follow_remote_cursor = false
+follow_remote_window = false
+keyboard_mode = 'map'
+view_only = false
+sync-init-clipboard = false
+trackpad-speed = 100
+
+[options]
+collapse_toolbar = ''
+zoom-cursor = ''
+touch-mode = ''
+custom-fps = '30'
+codec-preference = 'auto'
+swap-left-right-mouse = ''
+i444 = ''
+
+[ui_flutter]
+
+[info]
+username = 'aidij'
+hostname = 'ramenpc-panda'
+platform = 'Windows'
+
+[transfer]
+write_jobs = []
+read_jobs = []

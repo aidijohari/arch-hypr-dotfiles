@@ -1,0 +1,4 @@
+/Sites
+/.cache/*
+/.config/**/[Cc]ache/**
+/Downloads/*

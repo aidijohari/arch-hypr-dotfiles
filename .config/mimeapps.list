@@ -1,0 +1,25 @@
+[Added Associations]
+application/x-extension-htm=zen.desktop;firefox.desktop;
+application/x-extension-html=zen.desktop;firefox.desktop;
+application/x-extension-shtml=zen.desktop;firefox.desktop;
+application/x-extension-xht=zen.desktop;firefox.desktop;
+application/x-extension-xhtml=zen.desktop;firefox.desktop;
+application/xhtml+xml=zen.desktop;firefox.desktop;
+image/png=imv-wayland-3.desktop;imv-wayland-2.desktop;imv-wayland.desktop;
+text/html=zen.desktop;firefox.desktop;
+x-scheme-handler/chrome=zen.desktop;firefox.desktop;
+x-scheme-handler/http=zen.desktop;firefox.desktop;
+x-scheme-handler/https=zen.desktop;firefox.desktop;
+
+[Default Applications]
+application/x-extension-htm=zen.desktop
+application/x-extension-html=zen.desktop
+application/x-extension-shtml=zen.desktop
+application/x-extension-xht=zen.desktop
+application/x-extension-xhtml=zen.desktop
+application/xhtml+xml=zen.desktop
+image/png=imv-wayland-3.desktop;
+text/html=zen.desktop
+x-scheme-handler/chrome=zen.desktop
+x-scheme-handler/http=zen.desktop
+x-scheme-handler/https=zen.desktop
